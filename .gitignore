@@ -1,0 +1,30 @@
+# Credentials and local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+*.local.json
+.DS_Store
+.venv/
+__pycache__/
+.cache/
+*.blend[0-9]*
+# Keep generated files and review binary sources separately
+/outputs/
+/renders/
+/cache/
+/private/
+**/frames/
+*.blend
+*.glb
+*.fbx
+*.exr
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.m4a

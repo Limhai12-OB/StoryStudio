@@ -1,0 +1,4 @@
+# Preserve exact bytes across platforms, including the protected source.
+.agents/skills/in-this-town/SKILL.md -text -filter -ident
+*.blend binary
+*.glb binary
