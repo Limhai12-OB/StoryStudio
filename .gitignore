@@ -1,6 +1,4 @@
 # Credentials and local overrides
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -28,3 +26,5 @@ __pycache__/
 *.mp3
 *.flac
 *.m4a
+config.bat
+node_modules

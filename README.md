@@ -2,7 +2,7 @@
 
 StoryStudio aims to turn an approved premise into an original, approximately one-minute 3D short. Codex Web coordinates production. The owner directs, reviews and publishes manually.
 
-**Foundation review only.** No production runner, episode or rendering proof exists. Read [agent instructions](AGENTS.md) before changes.
+The [render proof](experiments/render-proof/README.md) demonstrates a six-second synthetic animation. The [orchestration CLI](docs/ORCHESTRATION.md) validates and recovers synthetic planning records. Episode production has not started. Read [agent instructions](AGENTS.md) before changes.
 
 | Question | Reference |
 |---|---|
